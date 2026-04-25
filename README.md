@@ -1,4 +1,4 @@
-# 📊 Blinkit Sales Performance Analysis  
+# 📊 Blinkit Sales Performance Analysis
 
 ## 📌 Project Overview  
 This project analyzes Blinkit’s sales performance, customer satisfaction, and inventory distribution using SQL and Power BI to identify patterns across products, outlets, and locations.
@@ -39,5 +39,4 @@ The goal is to extract meaningful business insights that support revenue optimiz
 <img width="1276" height="726" alt="image" src="https://github.com/user-attachments/assets/1115aa59-0a86-4684-801f-59aa92a0ef51" />
 
 
-Dashboard Preview
 
